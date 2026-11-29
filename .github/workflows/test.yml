@@ -1,0 +1,30 @@
+name: Test
+
+# Installs the formula from this tap on clean machines, runs its test and
+# audits it.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - name: Install
+        run: brew install vex-language/tap/vex
+      - name: Test
+        run: brew test vex-language/tap/vex
+      - name: Audit
+        run: brew audit --strict --online vex-language/tap/vex
+      - name: Run vex
+        run: |
+          vex version
+          vex doctor || true
