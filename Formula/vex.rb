@@ -3,7 +3,6 @@
 class Vex < Formula
   desc "Compiled, statically typed language for native programs"
   homepage "https://vexlang.web.app"
-  version "0.2.0"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
