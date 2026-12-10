@@ -2,24 +2,28 @@
 # on Linux the C toolchain it builds programs with.
 class Vex < Formula
   desc "Compiled, statically typed language for native programs"
-  homepage "https://vexlang.web.app"
+  homepage "https://vexlang.org"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     on_arm do
-      url "https://github.com/vex-language/vex-lang/releases/download/v0.2.0/vex-sdk-0.2.0-macos-arm64.tar.xz"
-      sha256 "028c6eb856efb1811794b4b9de9cd74fc47d196a6075b420e8cdc02e52cce1da"
+      url "https://github.com/vex-language/vex-lang/releases/download/v0.3.1/vex-sdk-0.3.1-macos-arm64.tar.xz"
+      sha256 "ec8b7c2df2e0ab52ab270ad24d8e67f3be6d3bcbeff5d5bbbf935c323eddb98a"
     end
     on_intel do
-      url "https://github.com/vex-language/vex-lang/releases/download/v0.2.0/vex-sdk-0.2.0-macos-x64.tar.xz"
-      sha256 "e1960d254cd3b8b3670af6353e0aebc0fe1910cd402736ec1f13aa49c63ef968"
+      url "https://github.com/vex-language/vex-lang/releases/download/v0.3.1/vex-sdk-0.3.1-macos-x64.tar.xz"
+      sha256 "006c0a62b1dd4f33d13e023bcb88395a9d913e21bbd116a4c5a0d2060460be76"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/vex-language/vex-lang/releases/download/v0.2.0/vex-sdk-0.2.0-linux-x64.tar.xz"
-      sha256 "6e413001ff64cfc00243e0d263ea01a43e0eddbfc874182e8e30bb392a3c39c6"
+      url "https://github.com/vex-language/vex-lang/releases/download/v0.3.1/vex-sdk-0.3.1-linux-x64.tar.xz"
+      sha256 "a13ca1f000f3e21b6830593e4b799fa2aa494d2621e73b5cc3e767508057eb3a"
+    end
+    on_arm do
+      url "https://github.com/vex-language/vex-lang/releases/download/v0.3.1/vex-sdk-0.3.1-linux-arm64.tar.xz"
+      sha256 "26b1b5eea1fc9624854afa9e534ac942751a167fc7ea40d9e89c50c2dae4810a"
     end
   end
 
